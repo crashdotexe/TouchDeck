@@ -1,0 +1,36 @@
+# Build results and local test output
+*.exe
+*.dll
+*.pdb
+*.obj
+*.zip
+bin/
+obj/
+QA/
+qa-*/
+release/
+outputs/
+
+# Personal settings and profile data
+config.xml
+config-v*-backup.xml
+*.tdprofile
+*.tdprofile.zip
+*.user
+*.suo
+.vs/
+AppData/
+Bundled-*/
+Sounds21/
+*.tmp
+*.log
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+
+# Local tooling
+Thumbs.db
+Desktop.ini
+.DS_Store
