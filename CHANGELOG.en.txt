@@ -1,0 +1,24 @@
+TOUCHDECK 2.2 BETA
+- German and English application interface.
+- System language selected automatically; English fallback for unsupported languages.
+- Manual language selection saved in the configuration, applied after restart.
+- English help and bundled YouTube player/connector UI.
+- Existing profiles, macro identifiers and personal names are preserved.
+
+2.1 Beta
+- Native tools: countdown, stopwatch, network, system information and local WAV soundboard.
+- Advanced macros, global bar, live widgets, profile rules and clean tester executable.
+- External hotkeys and schedules are opt-in and limited to safe workflows.
+
+2.0
+- Windows startup, automatic mouse return, monitor identity detection.
+- Equalizer page, filter export and optional Equalizer APO connection.
+
+1.9.1
+- Game scan-code input, configurable key-press duration and focus guard.
+
+1.9
+- Visible YouTube web player, playlist controls and Windows media mode.
+
+1.8 and earlier
+- Tile design and triggers, folders, profile import/export, macros, program launch, media and audio controls, clocks, wallpaper and BeamNG telemetry.

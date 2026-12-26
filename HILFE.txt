@@ -1,0 +1,109 @@
+Sprache: Einstellungen > Allgemein > Sprache. System (automatisch), Deutsch oder English. Aenderung gilt beim naechsten Start; Profile und Makros bleiben unveraendert.
+
+TOUCHDECK 2.2 - Neue Funktionen
+TouchDeck 2.2 Beta - neue Funktionen
+====================================
+
+Einzelne EXE, kein Installer oder zusaetzlicher Download fuer den Kern.
+Unterstuetzt Windows 10/11 mit den Windows-Systemkomponenten.
+
+TouchDeck-Tester-2.2.exe: Leerer Start mit Desktop / Start, ohne persoenliche Profile,
+Makros, Design, Sounddateien, YouTube-Konto oder Autostart. Einstellungen liegen
+getrennt unter %APPDATA%\TouchDeck-Tester. Beim ersten Start werden nur mitgelieferte
+Programmressourcen entpackt. Nach dem ersten Bearbeiten werden Testprofile gespeichert.
+TouchDeck-2.2.exe: Normale Version; verwendet %APPDATA%\TouchDeck und migriert
+vorhandene Profile. Vor der Migration wird config-v2.0-backup.xml angelegt.
+Die beiden EXEs nicht gleichzeitig starten. Vorherige Version zuerst beenden.
+
+Start: In den Einstellungen den Editor oeffnen (oder Tray-Symbol doppelt anklicken).
+Im Editor unter 2.2 Werkzeuge: Erweiterte Optionen, Makro-Bibliothek, Buttons suchen.
+Neue Live-Widgets: Uhr, CPU, RAM, GPU, GPU-/CPU-Temperatur, FPS, Volume, Mic, Media.
+Messwerte werden nur angezeigt, wenn Windows bzw. vorhandene Messquellen sie liefern.
+Globale Leiste: maximal sechs normale Tap-Buttons; Profil- und Fensterregeln,
+letzte Seite wiederherstellen, Ordner nach erfolgreichem Makro verlassen.
+
+Makros: IfProcessRunning, IfVariableEquals, Else, EndIf, SetVariable,
+TextTemplate ({date}, {time}, {process}, {var:name}), RunPreset, CancelMacro.
+Globale Hotkeys und taegliche Zeitplaene sind standardmaessig ausgeschaltet und
+muessen bewusst aktiviert werden. Sie unterstuetzen Audio/Medien/Logik und Wartezeiten,
+nicht unbeaufsichtigte Tastatureingaben, Programmstarts oder Spielmakros.
+Stopp / Verlauf am unteren Rand: laufende Makros abbrechen; letzte 100 Aktionen
+in dieser Sitzung ansehen.
+
+Tools: drei Countdown-Timer, Stoppuhr und Rundenzeiten; lokaler Netzwerkdurchsatz,
+manueller Ping (sendet ICMP an selbst eingegebenes Ziel); CPU, RAM, Laufwerke und
+Systemlaufzeit; Soundboard mit eigener lokaler PCM-WAV-Datei (8/16 Bit, max. 3 Minuten
+und 32 MiB), Trim und Lautstaerke. Soundboard spielt ueber normalen Windows-Ausgang,
+nicht ueber ein virtuelles Mikrofon. Keine mitgelieferten Sounds.
+
+Bestehende Funktionen aus 2.0 bleiben erhalten: Mediensteuerung, Audiomixer,
+Editor, Profilimport, Programme, Design, Uhr, YouTube und vorhandene Spiel-Optionen.
+Ausnahmen: systemweiter EQ benoetigt weiterhin optional Equalizer APO; YouTube
+benoetigt Internet/Browser und der alte Connector optional eine Browsererweiterung.
+Hardware-Sensoren und FPS sind von den verfuegbaren Windows-/Hardwarequellen abhaengig.
+Keine zusaetzliche Software ist fuer die neuen 2.1-Kernfunktionen noetig.
+Beta: Bitte testen; nicht alle Feature-Wuensche sind bereits umgesetzt.
+
+TOUCHDECK – KURZANLEITUNG
+
+NEU IN 2.0
+Windows-Autostart: Einstellungen > Allgemein. Start beim Login, ohne doppelte Instanz. Das Ein-Datei-Update aktualisiert vorhandenen Autostart.
+Maus-Automatik: Einstellungen > Allgemein > Maus automatisch zurück. AN = Zeiger auf separatem TouchDeck-Bildschirm wird auf letzte Position des Hauptmonitors gesetzt. Kein Eingriff durch die neue Automatik während Touch-Gesten, gedrückten Maustasten, im Editor oder in Einstellungen. Strg + Umschalt halten oder im Infobereich Maus 30 Sek. freigeben.
+Equalizer: EQ links antippen. 10 Bänder, Bass/Höhen/Stimmen/Gaming/Neutral, Pegelreserve. Für tatsächlichen Systemton zuerst Equalizer APO manuell installieren, Wiedergabegerät in APO aktivieren, ggf. neu starten. Dann APO verbinden, config.txt wählen und Sicherung bestätigen; Ausgabe wählen und EQ: AN. TouchDeck schreibt eine eigene Filterdatei, andere Filter bleiben erhalten. EQ AUS / APO trennen: eigener Filter deaktiviert. Ohne APO nur Regler und Filterexport. Details in README.txt.
+
+NEU IN 1.8
+Tile-Design / Tastendruck: Im Editor eine Kachel wählen und den Button oberhalb der Beschriftungsfelder öffnen. Füll-, Schrift-, Rahmen- und Symbolfarben, eigene Transparenz, Rahmenstärke, Rundung, Schrift-/Icon-Größe sowie Zusatztext einstellen. Bild-Icons behalten Originalfarben. Globale Transparenz kann pro Tile überschrieben werden.
+Tastendruck: Tippen = normal; Halten = eine Key-Kombination bleibt gedrückt bis zum Loslassen; Wiederholen = dieselbe Key-Kombination wird solange wiederholt; Kurz / lang = normal tippen oder eine zweite Tastenkombination ab eingestellter Dauer. Halten/Wiederholen erfordern genau eine Key-Aktion. ToggleKey wechselt zwischen zwei Kombinationen bei jedem Tippen. Fokuswechsel, Loslassen und Abbruch beenden gehaltene Eingaben. Zeitabstände sind näherungsweise (Windows-UI-Timer).
+War Thunder: Die unveränderte Standardkachel Flares / Chaff wiederholt beim Halten im Standardabstand von 150 ms. Bei eigenen Belegungen im Editor Wiederholen wählen. Tastenbelegung im Spiel kontrollieren; nur in zulässigen Spielmodi nutzen.
+Ordner: + Ordner / Unterseite erzeugt eine Kachel und eine untergeordnete Seite. Im Editor zeigt die Seitenliste den Pfad. Auf dem Deck öffnet das Tile den Ordner; Zurück führt wieder zur übergeordneten Seite. Verschachtelte Ordner sind möglich. Zum Löschen im Editor die Unterseite wählen und zuerst deren Unterordner löschen.
+Profil import/export im linken Editorbereich speichert ein einzelnes Profil (.tdprofile) mit Seiten, Ordnern, Makros, Kachelstilen, Cover und lokalen Bild-Icons (bis 16 MB/Bild, 32 MB insgesamt). EXE-Dateien werden nicht eingebettet; Pfade auf anderen PCs prüfen. Nur vertrauenswürdige Profile importieren; Aktionen vor Übernehmen kontrollieren.
+Einstellungen > Design > Design-Presets verwalten: Globales Hintergrund-/Transparenz-/Uhrendesign unter eigenem Namen speichern, anwenden oder löschen. Einzelne Tile-Stile bleiben davon unberührt.
+
+GAME INPUT HOTFIX 1.9.1
+In Einstellungen > Allgemein: Spiel-Eingabe Scancode (Standard) oder Virtuelle Taste und Spiel-Tastendruck (Standard 90 ms). Diese Werte gelten für Spiel-Makroseiten, z. B. War Thunder. Die Tastenkombinationen müssen weiterhin im Spiel belegt sein. Beim Test „Gesendet: … (Scan)“ bedeutet nur, dass die Eingabe gesendet wurde; ob das Spiel sie annimmt, lässt sich nicht aus SendInput ableiten. Bei fehlender Reaktion längere Dauer ausprobieren. Keine Eingabeschutzmaßnahmen umgehen.
+
+PROFILE UND BUTTONS
+Links ein Profil auswählen. Auto-Profil wechselt das Deck, wenn ein zugeordnetes Programm den Fokus bekommt. Mit Deck kehrst du von Uhr und YouTube zu den Profilseiten zurück.
+Im Editor Profile und Seiten anlegen, Buttons auswählen, Icon/Farbe ändern, Aktionen zuweisen oder mehrere Aktionen kombinieren. EXE-Dateien können direkt importiert werden. Änderungen mit Übernehmen speichern.
+Spielmakros müssen zu den Tastenbelegungen im Spiel passen; sie werden nur im aktiven Zielspiel ausgeführt.
+
+DESIGN
+Einstellungen > Design: Bild oder GIF wählen. Abdunklung und Bildanpassung separat wählen.
+Transparentmodus einschalten und 0–100 % Button-Transparenz einstellen. 0 % = normal, 100 % = Füllung und Rand unsichtbar. Schrift, Icon und Klickfläche bleiben erhalten. Profilflächen, Seitentasten und normale Deck-Buttons werden transparent. Einstellungsoberfläche und reine Messkarten bleiben lesbar.
+Für maximale Sicht auf den Hintergrund auch die Bildabdunklung reduzieren.
+
+UHREN
+Uhr links antippen. Unter Einstellungen > Uhren zwischen Digital, Minimal, Retro LED, Analog und Eigenes Zifferblatt wechseln. Größe, Farbe, Sekunden, Datum und 12-/24-Stunden-Format ändern.
+Deck-Kopfblendung optional aktivieren: Uhrzeit erscheint in normalen Profilseiten zusätzlich zum Titel.
+Eigene Zifferblätter: PNG/JPG/BMP ohne Zeiger importieren. Bestenfalls quadratische PNG mit mittigem Drehpunkt verwenden. TouchDeck zeichnet eigene Live-Zeiger darüber. Rainmeter-Skins sind nicht direkt ausführbar; daraus nur passende Bilddateien gemäß Lizenz übernehmen.
+Design-Ideen: Rainmeter Discover und Wikimedia Commons (Links in Einstellungen).
+
+YOUTUBE / YOUTUBE MUSIC (1.9)
+Modus Webplayer (Standard): Links YouTube antippen, Playlist-Link einstellen, URL einer öffentlichen/nicht gelisteten YouTube-Playlist oder eines Videos einfügen und speichern. Webplayer öffnen. Die offizielle YouTube-Einbettung erscheint in einem eigenen sichtbaren Browser-Tab. Bei blockiertem Autostart einmal direkt im Browser auf Play drücken. In TouchDeck Titel auswählen, Play/Pause, vor/zurück, Zufall und Wiederholen. Titel/Künstler werden über öffentliche Metadaten ergänzt, sofern verfügbar; sonst nummerierte Einträge. Keine Erweiterung, kein API-Schlüssel, kein Kopplungscode.
+Der Player-Tab muss sichtbar bleiben. Ist der Tab ausgeblendet oder der Player nicht im Sichtbereich, pausiert die Wiedergabe. Eingebettete private/gesperrte Videos oder automatisch erzeugte Mixe können nicht unterstützt sein. Bei Fehler 153, fehlenden Titeln oder blockierter Einbettung den normalen Browser verwenden.
+Modus Windows-Medien: YouTube ganz normal im Browser starten. Play/Pause und Titelsprung über Windows-Medienschnittstelle, aktueller Titel/Künstler je nach Quelle. Keine vollständige Warteschlange nötig/verfügbar. Für Hintergrundmusik geeignet.
+Modi oben auf der YouTube-Seite oder in Einstellungen > YouTube wechseln. Der alte Connector bleibt optional und ist im Standardmodus nicht aktiv.
+Webplayer-Verbindung ausschließlich lokal auf Port 47672; Sitzung wird beim Öffnen automatisch erstellt. Player kann in den Einstellungen getrennt werden.
+
+ALTER OPTIONALER BROWSER-CONNECTOR
+Der optionale Browser-Connector steuert deine bereits geöffnete YouTube-Seite. Kein eingebauter Streaming-Client und keine Anmeldung in TouchDeck.
+1. Einstellungen > YouTube: Anbindung aktivieren, Kopplungscode kopieren.
+2. In Chrome chrome://extensions oder in Edge edge://extensions öffnen.
+3. Entwicklermodus aktivieren und Entpackte Erweiterung laden wählen. Den Unterordner YouTube-Connector aus dem Programmordner auswählen. Den Ordner nicht löschen oder verschieben.
+4. Über das Erweiterungssymbol TouchDeck Connector öffnen, Code einfügen, Koppeln drücken.
+5. YouTube / YouTube Music in demselben Browserprofil öffnen bzw. Tab neu laden. Playlist starten und Warteschlange öffnen. Die entsprechende TouchDeck-Seite zeigt die erkannten Titel.
+6. Einen Titel antippen oder Play/Pause, Zurück und Weiter verwenden. Bei mehreren erkannten Tabs kannst du wechseln. Ein optionaler Playlist-Link öffnet deine Playlist im normalen Browser.
+Der Connector liest nur sichtbare, vom YouTube-Frontend bereitgestellte Titel/Warteschlangenelemente. Er lädt keine Musikdateien herunter. Private Playlists funktionieren nur soweit sie im eigenen angemeldeten Browser angezeigt werden. Noch nicht geladene Einträge erscheinen erst, wenn der Browser sie rendert. Änderungen am YouTube-Weblayout oder Hintergrunddrosselung können Teile der Integration unterbrechen.
+Ohne Connector bleiben globale Windows-Medientasten verfügbar. Die Playlist-Auswahl benötigt den Connector. Browser-Play/Pause kann durch Browserregeln blockiert werden.
+Die Verbindung bleibt am lokalen Rechner: 127.0.0.1:47671, mit zufälligem Kopplungscode. Bei Portkonflikt ausschalten, anderen Dienst beenden und erneut einschalten. Keine Cloud-Verbindung, keine Konto-Zugangsdaten. Code nur mit deiner eigenen Erweiterung teilen. Bei Bedarf neuen Code erzeugen oder den Connector ausschalten.
+
+MAUS
+Allgemein > Maus zurück auf Desktop setzt den Zeiger einmal auf den normalen Monitor bzw. die letzte bekannte Position dort. Die automatische Rückholung nach Touch kann ein- und ausgeschaltet werden. Die neue Maus-Automatik kann zusätzlich die physische Maus vom separaten TouchDeck-Bildschirm auf den Hauptmonitor zurücksetzen.
+
+UPDATES & HILFE
+Hier findest du diese Anleitung und das Änderungsprotokoll. Versionsprüfung bleibt bei Bedarf mit eigener HTTPS-Manifestdatei konfigurierbar. Update-Installation erfolgt manuell per Update.cmd oder entpacktem ZIP.
+Deine Konfiguration liegt in %APPDATA%\TouchDeck\config.xml. Vor Updates den Ordner sichern. Windows-Autostart unter Einstellungen > Allgemein ein- und ausschalten. Das Ein-Datei-Update aktualisiert einen bereits registrierten Autostart automatisch.
+
+BEAMNG
+Optionen > Andere > Protokolle: OutGauge 127.0.0.1:4444 und MotionSim 127.0.0.1:4445 aktivieren. Siehe README für genauere Hinweise. Cockpit zeigt Fahrspur, keine vollständige Straßenkarte.
+

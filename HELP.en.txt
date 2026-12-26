@@ -1,0 +1,33 @@
+TOUCHDECK 2.2 BETA — HELP
+
+LANGUAGE
+Settings > General > Language. System (automatic) uses the Windows display language: German for German Windows, English otherwise. Deutsch and English override it. Restart TouchDeck after changing your choice. Existing profile names, button labels and macro data are not translated.
+
+GETTING STARTED
+Open the editor from Settings or double-click the tray icon. Create a profile and page, select the page type, then add buttons. Drag and resize tiles in the layout. Click Apply to activate and save. Use the import/export buttons to share profiles; only import profiles from trusted sources.
+
+PROFILES AND ACTIONS
+Profiles can switch automatically according to the active process, optionally matching a window title. Create game macro pages for a specified executable; game keys are sent only to that active process. In the action grid choose an action, target and value. Key records a keyboard combination; Hold has a duration in milliseconds; Wait pauses between actions. Focus changes stop keyboard macros. See the contextual help under the action grid.
+Page, Profile and Folder navigate between pages and profiles. Launch and LaunchApp open programs or links. Media actions control the selected media source; audio actions control Windows master, microphone or application volume.
+
+ADVANCED OPTIONS
+The editor offers global bar buttons, live widgets, profile behavior, notes/search, macro presets, global hotkeys and schedules. External triggers are off by default and must be enabled deliberately. They only support safe audio, media, logic and timing actions; no unattended keyboard/game macros or program launches. Use Stop macros and Action history to monitor execution.
+
+TOOLS
+Use Tools for countdown timers, stopwatch and laps, network throughput and a manual ping, hardware information and a local WAV soundboard. Soundboard supports uncompressed PCM WAV (mono/stereo, 8/16-bit, max. 3 minutes, 32 MiB), trim and volume. Playback uses the normal Windows audio output, not a virtual microphone.
+
+DISPLAY AND DESIGN
+Settings > General: choose the monitor, startup, automatic profile switching, mouse return and game input options. The program supports touch and normal mouse input. Automatic mouse return is intended for a separate secondary display. Use temporary mouse release if necessary.
+Settings > Design: choose an image or GIF, fit and dimming, global tile transparency and design presets. Settings > Clocks: select a style, color, size, seconds, date, time format or local clock face.
+
+MEDIA AND EQUALIZER
+The Windows mixer displays active audio sessions. The EQ page supports ten bands and filter export; actual system-wide EQ requires optional Equalizer APO and deliberate connection. Never overwrite an unrelated filter file.
+YouTube > Web player: set a public playlist/video link, open the player and start playback once in the browser. Keep the official player visible; hiding it pauses playback. Windows media mode controls the normal browser media session, while the optional connector uses a browser extension and pairing code. YouTube requires an internet connection.
+
+HARDWARE
+System and hardware pages show readings when sources are available. FPS and temperature support depend on hardware, drivers and available Windows sensor interfaces. BeamNG telemetry needs the in-game OutGauge and MotionSim protocols configured to the same loopback ports as TouchDeck.
+
+UPDATES AND DATA
+Automatic update checking is disabled by default and requires an HTTPS update manifest. Installation remains manual. Close the previous version before launching an update.
+The normal build uses %APPDATA%\TouchDeck; the tester build uses %APPDATA%\TouchDeck-Tester. A new tester configuration starts with an empty Desktop / Start page and no personal data. Existing configurations remain intact.
+No additional downloads are required for the core native application.

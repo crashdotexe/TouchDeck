@@ -1,0 +1,3 @@
+# Beispiel für eine eigene HTTPS-Updatequelle, kein aktiver Update-Server.
+version=2.2
+url=https://example.invalid/TouchDeck-2.2-Update.cmd

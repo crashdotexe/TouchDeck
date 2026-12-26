@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>TouchDeck · YouTube Player</title>
+<link rel="stylesheet" href="/player.css">
+<script src="/player.js" defer></script>
+</head>
+<body>
+<main>
+  <header><span class="brand"><span class="mark">▶</span> TouchDeck</span><span class="tag">YouTube Player</span></header>
+  <section id="surface" aria-label="YouTube video player">
+    <div id="player"></div>
+  </section>
+  <div class="transport">
+    <button id="previous" type="button" aria-label="Previous track">⏮</button>
+    <button id="toggle" type="button">▶ Play</button>
+    <button id="next" type="button" aria-label="Next track">⏭</button>
+  </div>
+  <p id="status" role="status">Connecting to TouchDeck …</p>
+  <p class="hint">The official YouTube player stays visible. Choose and control the playlist in TouchDeck. Minimizing the window or hiding the tab pauses playback.</p>
+  <a id="openYoutube" href="https://www.youtube.com/" target="_blank" rel="noopener">Open on YouTube ↗</a>
+</main>
+</body>
+</html>

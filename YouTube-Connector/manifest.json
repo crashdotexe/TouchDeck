@@ -1,0 +1,11 @@
+{
+ "manifest_version":3,
+ "name":"TouchDeck YouTube Connector",
+ "version":"1.0.0",
+ "description":"Zeigt die sichtbare YouTube-Warteschlange lokal in TouchDeck an und steuert den vorhandenen Browser-Player.",
+ "permissions":["storage"],
+ "host_permissions":["https://www.youtube.com/*","https://music.youtube.com/*","http://127.0.0.1:47671/*"],
+ "background":{"service_worker":"background.js"},
+ "action":{"default_popup":"popup.html"},
+ "content_scripts":[{"matches":["https://www.youtube.com/*","https://music.youtube.com/*"],"js":["content.js"],"run_at":"document_idle","all_frames":false}]
+}

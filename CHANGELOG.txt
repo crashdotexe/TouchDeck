@@ -1,0 +1,78 @@
+2.2 Beta: Deutsch/Englisch, automatische Windows-Anzeigesprache, manuelle Auswahl.
+2.1 Beta: Native Werkzeuge, erweiterte Makros, globale Leiste, Live-Widgets, Profilregeln und saubere Tester-EXE.
+TOUCHDECK 2.0 – FINAL
+- Windows-Autostart direkt in Einstellungen; vorhandener Autostart wird beim Ein-Datei-Update aktualisiert.
+- Automatische Maus-Rückführung auf den Hauptmonitor; separat abschaltbar, temporäre Freigabe und Schutz während Touch-Gesten.
+- Monitorwahl anhand Gerätekennung; Bildschirmwechsel werden erkannt.
+- Equalizer-Seite mit 10 Frequenzbändern, fünf Presets, Pegelreserve, Filter-Export und optionaler Equalizer-APO-Anbindung.
+- APO-Verknüpfung nach Bestätigung mit Sicherung der vorhandenen Konfiguration; eigene Filterdatei, Gerätezuordnung und Bypass.
+- Konfigurationsversion 20; bestehende Profile und Funktionen bleiben erhalten.
+- Statische und simulierte YouTube-Tests erfolgreich; nativer Windows-Build und Live-APO-Test stehen aus.
+
+TOUCHDECK 1.9.1 – GAME INPUT HOTFIX
+- Spiel-Makroseiten: Standard-Windows-Scan-Code-Eingaben mit Ziel-Tastaturlayout.
+- Tap-Dauer standardmäßig 90 ms, in Allgemein einstellbar; Modus konfigurierbar.
+- Key-Up verwendet die exakt gleiche Tasten-Kodierung wie Key-Down.
+- Halten, Wiederholen und langer Druck nutzen den Eingabemodus der Spielseite.
+- Vorhandene Belegungen, Profile, Fokusprüfung, Maus-Rückholung und Webplayer unverändert.
+- Statische Prüfungen erfolgreich. Native Windows- und Spieltests stehen aus.
+
+TOUCHDECK 1.9 – YOUTUBE OHNE ERWEITERUNG
+- Neuer Webplayer-Modus mit offizieller sichtbarer YouTube-IFrame-Integration,
+  automatischer lokaler Sitzung ohne Benutzer-Kopplungscode und Playlist-/Videolink.
+- Song-Auswahl, Play/Pause, vor/zurück, Zufall, Wiederholen, Zeitfortschritt.
+- Öffentliche Titel-/Autor-Metadaten, nummerierte Fallback-Titel.
+- Sichtbarer Browser-Player: keine versteckte Hintergrundwiedergabe.
+- Windows-Medien als Alternative und bisheriger Connector optional verfügbar.
+- Konfigurationsversion 19 mit Sicherung der alten Konfiguration.
+- Statische und simulierte Webplayer-/Connector-Tests erfolgreich.
+- Windows-Build und Live-YouTube-Wiedergabe noch nicht getestet.
+
+TOUCHDECK 1.8 – TILE-DESIGN, ORDNER UND TASTENDRUCK
+- Eigene Kachelfarben für Füllung, Schrift, Symboltext und Rahmen.
+- Transparenz pro Tile, Rahmenbreite, runde/eckige Ecken, Text-/Icon-Größe und Zusatztext.
+- Physisches Halten, Wiederholung bis zum Loslassen, kurzer/langer Druck mit zweiter Tastenkombination; ToggleKey weiterhin verfügbar.
+- Standardkachel Flares / Chaff im War-Thunder-Profil mit Wiederholung (150 ms); eigene Tastenbelegungen bleiben erhalten.
+- Verschachtelte Ordner/Unterseiten mit Zurück-Navigation.
+- Einzelprofil-Import/-Export samt Bilddateien, Tile-Stilen und Ordnerstruktur.
+- Lokale globale Design-Presets für Wallpaper, Transparenz und Uhr.
+- Keine neue Timer-/Stoppuhr-Funktion.
+- Konfigurationsversion 18; Backups bestehender Einstellungen.
+- Native Windows-Kompilierung und tatsächliche Touch-Eingaben müssen auf Windows geprüft werden.
+
+TOUCHDECK 1.7.1 – HOTFIX
+- CS0136 in Dashboard17.cs behoben (YouTube-Ansicht).
+- Keine Funktions- oder Profiländerungen.
+
+TOUCHDECK 1.7 – DESIGN & MEDIEN
+
+NEU
+- Transparentmodus mit 0–100 % Deck-Button-Transparenz. Icon und Schrift bleiben vollständig sichtbar, Klickflächen bleiben erhalten.
+- Live-Vorschau für Hintergründe und Button-Transparenz.
+- Eigene Uhr-Ansicht: Digital, Minimal, Retro LED, Analog sowie importiertes Zifferblatt. Farbe, Größe, Sekunden, Datum, 12/24 Stunden und optionale Kopfzeile einstellbar.
+- YouTube-/YouTube-Music-Steuerung als optionale lokale Browser-Erweiterung für Chrome/Edge. Vorhandene Browser-Tabs, gemeldete Warteschlange, Titelauswahl und Wiedergabesteuerung. Keine separaten Kontodaten oder Musik-Downloads.
+- Maus einmal auf den Desktop zurückholen, automatische Rückholung nach Touch konfigurierbar.
+- Einstellungen in fünf Reiter aufgeteilt; Anleitung und Änderungsprotokoll direkt lesbar.
+- Profileinstellungen und vorhandene Designs bleiben erhalten; Konfigurationsversion 17 mit Sicherung beim ersten Laden einer älteren Version.
+- Neue Selbsttests für Migration, Farbe/Transparenz, Uhren und Connector-Daten. Windows-Selbsttest weiterhin separat ausführbar.
+
+DATEIEN / INSTALLATION
+TouchDeck-1.7-Update.cmd – ein Update-Paket, lokale Kompilierung.
+TouchDeck-Quellcode-1.7.zip – vollständiger Quellcode, Build- und Startskripte, Browser-Connector, Anleitung.
+YouTube-Connector – optional; einmalig im Browser laden.
+
+1.6 – BeamNG LIVE-COCKPIT
+OutGauge, MotionSim, Drehzahl, Geschwindigkeit, Gang und Fahrzeugdaten, lokale Fahrspur, drei Makroseiten.
+
+1.5.1 – MAUS-HOTFIX
+Touch-Cursor-Schutz, Dateidialoge auf normalem Monitor, optionales Hilfsskript.
+
+1.5 – DESIGN & PROFILE
+Einstellungen, Versionsprüfung, GIF-/Bild-Hintergründe, Profil-Cover, War-Thunder-Profil.
+
+1.4 – PROGRAMME & EDITOR
+Programm-Icons, EXE-Direktimport, Spiel-Makroseiten; entfernte Browser-/Spotify-Presets.
+
+HINWEIS
+1.7 ist als lokal kompilierbare Windows-Version bereitgestellt. Statische C#-Struktur und JavaScript-Prüfungen im Entwicklungsumfeld; kein nativer Windows-Build in dieser Umgebung verfügbar. YouTube-Frontend-Integration experimentell, Browser-Liveprüfung auf dem Ziel-PC erforderlich.
+
